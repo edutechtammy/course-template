@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[Course Code] - Course Overview</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5.3.2 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+
+    <!-- Canvas Complete CSS -->
+    <link rel="stylesheet" href="css/canvas-complete.css">
+
+    <!-- CidiLabs Activities CSS -->
+    <link rel="stylesheet" href="css/cidilabs-activities.css">
+
+    <!-- Font Awesome 6.0.0 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --tstc-blue: #1d2757;
+            --tstc-red: #d13138;
+        }
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: #f8f9fa;
+        }
+        .course-header {
+            background-color: var(--tstc-blue);
+            color: white;
+            padding: 2.5rem 0;
+        }
+        .course-header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+        .course-header p {
+            font-size: 1.1rem;
+            opacity: 0.85;
+            margin-bottom: 0;
+        }
+        .module-card {
+            border: 2px solid #dee2e6;
+            border-radius: 8px;
+            transition: all 0.25s ease;
+            background: white;
+        }
+        .module-card:hover {
+            border-color: var(--tstc-blue);
+            box-shadow: 0 4px 14px rgba(29, 39, 87, 0.15);
+        }
+        .module-number {
+            background-color: var(--tstc-blue);
+            color: white;
+            font-weight: 700;
+            font-size: 0.85rem;
+            padding: 0.3rem 0.65rem;
+            border-radius: 4px;
+            display: inline-block;
+            margin-bottom: 0.5rem;
+        }
+        .module-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--tstc-blue);
+            margin-bottom: 0.5rem;
+        }
+        .lesson-link {
+            display: block;
+            color: #444;
+            text-decoration: none;
+            padding: 0.3rem 0;
+            border-bottom: 1px solid #f0f0f0;
+            font-size: 0.92rem;
+            transition: color 0.2s;
+        }
+        .lesson-link:last-child {
+            border-bottom: none;
+        }
+        .lesson-link:hover {
+            color: var(--tstc-blue);
+            text-decoration: none;
+        }
+        .lesson-link i {
+            font-size: 0.75rem;
+            margin-right: 0.4rem;
+            color: var(--tstc-red);
+        }
+        .dev-tools-bar {
+            background: #e9ecef;
+            border-bottom: 2px solid #dee2e6;
+            padding: 0.6rem 0;
+            font-size: 0.875rem;
+        }
+        .dev-tools-bar a {
+            color: var(--tstc-blue);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .dev-tools-bar a:hover {
+            text-decoration: underline;
+        }
+        .originals-badge {
+            background: #6c757d;
+            color: white;
+            font-size: 0.7rem;
+            padding: 0.15rem 0.45rem;
+            border-radius: 3px;
+            vertical-align: middle;
+        }
+        .redesign-badge {
+            background: #1e7e34;
+            color: white;
+            font-size: 0.7rem;
+            padding: 0.15rem 0.45rem;
+            border-radius: 3px;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Dev Tools Bar -->
+    <div class="dev-tools-bar">
+        <div class="container-fluid">
+            <div class="d-flex gap-4 flex-wrap align-items-center">
+                <span class="text-muted">Developer Tools:</span>
+                <a href="README.html"><i class="fas fa-book-open me-1"></i>Template Reference</a>
+                <a href="00-development-templates/ai-guides/implementation-checklist.md"><i class="fas fa-tasks me-1"></i>Implementation Checklist</a>
+                <a href="00-development-templates/ai-guides/quick-reference-cards.md"><i class="fas fa-id-card me-1"></i>Quick Reference Cards</a>
+                <a href="00-development-templates/"><i class="fas fa-folder me-1"></i>Dev Templates</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Course Header -->
+    <div class="course-header">
+        <div class="container-fluid">
+            <h1>[Course Code]: [Course Title]</h1>
+            <p>Course Development Overview &mdash; Originals &amp; Redesign</p>
+        </div>
+    </div>
+
+    <!-- Module Grid -->
+    <div class="container-fluid py-4">
+        <div class="row g-4">
+
+            <!-- Module 1 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="module-card p-3 h-100">
+                    <div class="module-number">Module 1</div>
+                    <div class="module-title">[Module 1 Title]</div>
+                    <div class="mb-2">
+                        <span class="originals-badge">originals</span>
+                    </div>
+                    <a class="lesson-link" href="m01-title/originals/m1l1.html">
+                        <i class="fas fa-file-code"></i> M1L1 &mdash; [Lesson Title]
+                    </a>
+                    <!-- Add more originals lessons here -->
+                    <div class="mt-2 mb-2">
+                        <span class="redesign-badge">redesign</span>
+                    </div>
+                    <a class="lesson-link" href="m01-title/redesign/m1l1-redesign.html">
+                        <i class="fas fa-file-code"></i> M1L1 Redesign &mdash; [Lesson Title]
+                    </a>
+                </div>
+            </div>
+
+            <!-- Module 2 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="module-card p-3 h-100">
+                    <div class="module-number">Module 2</div>
+                    <div class="module-title">[Module 2 Title]</div>
+                    <div class="mb-2">
+                        <span class="originals-badge">originals</span>
+                    </div>
+                    <a class="lesson-link" href="m02-title/originals/m2l1.html">
+                        <i class="fas fa-file-code"></i> M2L1 &mdash; [Lesson Title]
+                    </a>
+                    <div class="mt-2 mb-2">
+                        <span class="redesign-badge">redesign</span>
+                    </div>
+                    <a class="lesson-link" href="m02-title/redesign/m2l1-redesign.html">
+                        <i class="fas fa-file-code"></i> M2L1 Redesign &mdash; [Lesson Title]
+                    </a>
+                </div>
+            </div>
+
+            <!-- Module 3 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="module-card p-3 h-100">
+                    <div class="module-number">Module 3</div>
+                    <div class="module-title">[Module 3 Title]</div>
+                    <div class="mb-2">
+                        <span class="originals-badge">originals</span>
+                    </div>
+                    <a class="lesson-link" href="m03-title/originals/m3l1.html">
+                        <i class="fas fa-file-code"></i> M3L1 &mdash; [Lesson Title]
+                    </a>
+                    <div class="mt-2 mb-2">
+                        <span class="redesign-badge">redesign</span>
+                    </div>
+                    <a class="lesson-link" href="m03-title/redesign/m3l1-redesign.html">
+                        <i class="fas fa-file-code"></i> M3L1 Redesign &mdash; [Lesson Title]
+                    </a>
+                </div>
+            </div>
+
+            <!-- Module 4 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="module-card p-3 h-100">
+                    <div class="module-number">Module 4</div>
+                    <div class="module-title">[Module 4 Title]</div>
+                    <div class="mb-2">
+                        <span class="originals-badge">originals</span>
+                    </div>
+                    <a class="lesson-link" href="m04-title/originals/m4l1.html">
+                        <i class="fas fa-file-code"></i> M4L1 &mdash; [Lesson Title]
+                    </a>
+                    <div class="mt-2 mb-2">
+                        <span class="redesign-badge">redesign</span>
+                    </div>
+                    <a class="lesson-link" href="m04-title/redesign/m4l1-redesign.html">
+                        <i class="fas fa-file-code"></i> M4L1 Redesign &mdash; [Lesson Title]
+                    </a>
+                </div>
+            </div>
+
+            <!-- Module 5 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="module-card p-3 h-100">
+                    <div class="module-number">Module 5</div>
+                    <div class="module-title">[Module 5 Title]</div>
+                    <div class="mb-2">
+                        <span class="originals-badge">originals</span>
+                    </div>
+                    <a class="lesson-link" href="m05-title/originals/m5l1.html">
+                        <i class="fas fa-file-code"></i> M5L1 &mdash; [Lesson Title]
+                    </a>
+                    <div class="mt-2 mb-2">
+                        <span class="redesign-badge">redesign</span>
+                    </div>
+                    <a class="lesson-link" href="m05-title/redesign/m5l1-redesign.html">
+                        <i class="fas fa-file-code"></i> M5L1 Redesign &mdash; [Lesson Title]
+                    </a>
+                </div>
+            </div>
+
+            <!-- Module 6 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="module-card p-3 h-100">
+                    <div class="module-number">Module 6</div>
+                    <div class="module-title">[Module 6 Title]</div>
+                    <div class="mb-2">
+                        <span class="originals-badge">originals</span>
+                    </div>
+                    <a class="lesson-link" href="m06-title/originals/m6l1.html">
+                        <i class="fas fa-file-code"></i> M6L1 &mdash; [Lesson Title]
+                    </a>
+                    <div class="mt-2 mb-2">
+                        <span class="redesign-badge">redesign</span>
+                    </div>
+                    <a class="lesson-link" href="m06-title/redesign/m6l1-redesign.html">
+                        <i class="fas fa-file-code"></i> M6L1 Redesign &mdash; [Lesson Title]
+                    </a>
+                </div>
+            </div>
+
+            <!-- Module 7 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="module-card p-3 h-100">
+                    <div class="module-number">Module 7</div>
+                    <div class="module-title">[Module 7 Title]</div>
+                    <div class="mb-2">
+                        <span class="originals-badge">originals</span>
+                    </div>
+                    <a class="lesson-link" href="m07-title/originals/m7l1.html">
+                        <i class="fas fa-file-code"></i> M7L1 &mdash; [Lesson Title]
+                    </a>
+                    <div class="mt-2 mb-2">
+                        <span class="redesign-badge">redesign</span>
+                    </div>
+                    <a class="lesson-link" href="m07-title/redesign/m7l1-redesign.html">
+                        <i class="fas fa-file-code"></i> M7L1 Redesign &mdash; [Lesson Title]
+                    </a>
+                </div>
+            </div>
+
+        </div><!-- /.row -->
+    </div><!-- /.container-fluid -->
+
+    <!-- Footer -->
+    <div class="container-fluid py-3 mt-3 border-top">
+        <p class="text-muted small text-center mb-0">
+            [Course Code] Course Development Project &bull; TSTC Instructional Design
+        </p>
+    </div>
+
+    <!-- Bootstrap 5.3.2 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/canvas-complete.js"></script>
+    <script src="js/cidilabs-scripts.js"></script>
+
+</body>
+</html>
